@@ -1,0 +1,476 @@
+{
+  "_note": "Recorded demo data. Rankings are the existing Notebook 07 output (neural_dev_rankings.csv, method neural_frozen, corpus catalog_v0_1) joined to the corpus for course fields. Only these exact query strings are supported; do not return these for any other input. evidence_excerpt is null because no verified excerpt exists.",
+  "mode": "recorded_demo",
+  "searches": [
+    {
+      "query_id": "Q001",
+      "query": "I want to analyze business data and communicate trends using dashboards.",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|DSCI 4730",
+          "course_code": "DSCI 4730",
+          "title": "Data Visualization",
+          "description": "Data visualization or displaying data in visual forms and is closely related to data analytics. In this class, students will study the theories of data visualization, design principles, and data visualization techniques. Students will learn the various tools for creating interactive data visualizations, such as charts, maps, graphs and specialized data visualizations.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|MGT 4110",
+          "course_code": "MGT 4110",
+          "title": "Analysis of Business Data",
+          "description": "Requirements:  Must meet RCB upper division course requirements and 45 semester hours.This course provides students with the fundamental concepts and tools needed to analyze data and make better decisions. Students will explore the capabilities and challenges of data-driven business decision-making. The course will include hands-on work with data and emerging analytics tools. Topics to be covered include data collection, data wrangling, and predictive analytics.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|CSC 4730",
+          "course_code": "CSC 4730",
+          "title": "Data Visualization",
+          "description": "Same as CMIS 4200. Data visualization or displaying data in visual forms and is closely related to data analytics. In this class, students will study the theories of data visualization, design principles, and data visualization techniques. Students will learn the various tools for creating interactive data visualizations, such as charts, maps, graphs and specialized data visualizations. (Same as CMIS 4200.)",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|HI 4450",
+          "course_code": "HI 4450",
+          "title": "Data Analytics in Healthcare",
+          "description": "Course Description: Data Analytics in Healthcare. Prerequisite: Entrance into BIS degree in Health Informatics or permission of instructor. This course provides the foundation needed to understand complex data structures and the requirements for retrieving and analyzing data to address healthcare questions. Students will gain an understanding of the methods, methodologies, and analytic tools required to select and prepare data for analysis. Students will gain knowledge of SAS, R, and Tableau for data querying through hands-on sessions. Students will also learn techniques for data evaluation and visualization.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|PMAP 4551",
+          "course_code": "PMAP 4551",
+          "title": "Data Analysis and Visualization",
+          "description": "Students learn about public use datasets and which statistics are appropriate to identify trends and areas of concern. Students also learn how to visualize data to communicate results of data analysis. May be repeated once for credit.",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q002",
+      "query": "How can I build interactive visual reports to help managers make data-driven decisions?",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|DSCI 4730",
+          "course_code": "DSCI 4730",
+          "title": "Data Visualization",
+          "description": "Data visualization or displaying data in visual forms and is closely related to data analytics. In this class, students will study the theories of data visualization, design principles, and data visualization techniques. Students will learn the various tools for creating interactive data visualizations, such as charts, maps, graphs and specialized data visualizations.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|CSC 4730",
+          "course_code": "CSC 4730",
+          "title": "Data Visualization",
+          "description": "Same as CMIS 4200. Data visualization or displaying data in visual forms and is closely related to data analytics. In this class, students will study the theories of data visualization, design principles, and data visualization techniques. Students will learn the various tools for creating interactive data visualizations, such as charts, maps, graphs and specialized data visualizations. (Same as CMIS 4200.)",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|CMIS 4200",
+          "course_code": "CMIS 4200",
+          "title": "Data Visualization",
+          "description": "Data visualization is about displaying information and data in visual forms (e.g., charts, maps, diagrams, 3D models) and is closely related to data analytics. Students will learn how to use Python and other tools to create interactive statistical charts, maps, network, and text visualizations. Students will also learn the principles of visualization design, cognitive basis of visualization, and the theoretical foundation of data visualization design.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|GEOG 4510",
+          "course_code": "GEOG 4510",
+          "title": "Geospatial Data Analytics and Visualization",
+          "description": "This course examines the role of data visualization in analytics, research, and decision-making, with emphasis on geospatial applications. It addresses the challenge of interpreting large, complex datasets and shows how visualization supports the extraction of meaningful insights. Students will learn both theory and practice, gaining skills in transforming datasets into effective visual representations and in visualizing spatial patterns and relationships. Applications span academic research, environmental studies, urban planning, and analytics. The course also integrates elements of database management and exploratory data analysis.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|PMAP 4551",
+          "course_code": "PMAP 4551",
+          "title": "Data Analysis and Visualization",
+          "description": "Students learn about public use datasets and which statistics are appropriate to identify trends and areas of concern. Students also learn how to visualize data to communicate results of data analysis. May be repeated once for credit.",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q003",
+      "query": "I want to learn how to design relational databases and write SQL queries to extract records.",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|CSC 4710",
+          "course_code": "CSC 4710",
+          "title": "Database Systems",
+          "description": "An introduction to the fundamental concepts and principles that underlie the relational model of data. Topics include formal query languages; SQL; query optimization; relational database design theory; physical database design, integrity, security, and concurrency control.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|DSCI 4710",
+          "course_code": "DSCI 4710",
+          "title": "Database Systems",
+          "description": "An introduction to the fundamental concepts and principles that underlie the relational model of data. Topics include formal query languages; SQL; query optimization; relational database design theory; physical database design, integrity, security, and concurrency control.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|ITEC 4711",
+          "course_code": "ITEC 4711",
+          "title": "Database Administration",
+          "description": "This course focuses on database administration concepts and processes. Topics include logical and physical database system organization, logical models, design issues, secondary storage considerations, normalization, and system backup and recovery.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|CIS 3730",
+          "course_code": "CIS 3730",
+          "title": "Data Management for AI",
+          "description": "Requirements: Must meet RCB upper division course requirements and 45 semester hours. This course introduces students to the principles and practices of managing both structured and unstructured data in modern information systems. Topics include types of data models and database management systems, data definition and manipulation, administration of database systems, and the management of databases, including database security, error recovery, concurrency control, and distributed database systems. The course provides hands-on skills and an understanding of how to manage data in modern business environments.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|HI 4450",
+          "course_code": "HI 4450",
+          "title": "Data Analytics in Healthcare",
+          "description": "Course Description: Data Analytics in Healthcare. Prerequisite: Entrance into BIS degree in Health Informatics or permission of instructor. This course provides the foundation needed to understand complex data structures and the requirements for retrieving and analyzing data to address healthcare questions. Students will gain an understanding of the methods, methodologies, and analytic tools required to select and prepare data for analysis. Students will gain knowledge of SAS, R, and Tableau for data querying through hands-on sessions. Students will also learn techniques for data evaluation and visualization.",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q004",
+      "query": "Looking for a class on structuring company data tables and querying information systems.",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|CSC 4710",
+          "course_code": "CSC 4710",
+          "title": "Database Systems",
+          "description": "An introduction to the fundamental concepts and principles that underlie the relational model of data. Topics include formal query languages; SQL; query optimization; relational database design theory; physical database design, integrity, security, and concurrency control.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|DSCI 4710",
+          "course_code": "DSCI 4710",
+          "title": "Database Systems",
+          "description": "An introduction to the fundamental concepts and principles that underlie the relational model of data. Topics include formal query languages; SQL; query optimization; relational database design theory; physical database design, integrity, security, and concurrency control.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|CIS 4930",
+          "course_code": "CIS 4930",
+          "title": "Data Science Foundations",
+          "description": "Requirements: Must meet RCB upper division course requirements and 45 semester hours. Technology advancements allow companies to capture and store large amounts of data. Managing, exploring, and leveraging big data is among organizations’ top priorities in the artificial intelligence age. This course teaches state-of-the-art machine learning algorithms that can be applied to organize, analyze, and visualize organizational data to provide business intelligence at the right time to solve problems, make critical decisions, and capitalize on opportunities in order to improve organizational performance and drive digital innovation.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|MGT 4020",
+          "course_code": "MGT 4020",
+          "title": "Introduction to Business Intelligence",
+          "description": "Requirements:  Must meet RCB upper division course requirements and 45 semester hours.This course focuses on the features, uses, and design strategies for IT-enabled managerial decision support.  Model-based, and knowledge-based application for business intelligence and corporate decision-making are emphasized. Implementation issues in the context of emerging business environments are also addressed.  Application areas include financial analysis, marketing research, and project management.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|CIS 2010",
+          "course_code": "CIS 2010",
+          "title": "Introduction to Information Systems",
+          "description": "This course provides an introduction to the role of information systems technology and applications in organizations and professional settings.  Students explore the issues associated with developing and managing information systems resources, aligning systems with business processes, utilizing communications networks, devising and applying analytics, and securing systems and data. Course participants examine the practices of companies and identify strategies that can be deployed to gain advantage in diverse settings",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q005",
+      "query": "I want to understand how to evaluate company financial statements and estimate business value.",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|FI 4020",
+          "course_code": "FI 4020",
+          "title": "Financial Analysis and Introduction to Loan Structuring",
+          "description": "Requirements:  Must meet RCB upper division course requirements and 45 semester hours.Students intensively examine financial statements and business characteristics to learn the information content of financial statements.  Applications focus on how they can be used to identify the pattern of funds need for a business and the best financing vehicle to meet that need. The primary tools of analysis are financial statement construction, cash flow statements, financial ratios, common-sized statements, cash budgets, proforma statements, sustainable growth rates, and cost-volume- profit analysis. Students evaluate the needs of a variety of companies that differ with respect to type, industry, profitability, growth, seasonality, cyclicality, and degree of distress. The primary teaching method is case analysis, and a significant course objective is development of communication skills.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|FI 4350",
+          "course_code": "FI 4350",
+          "title": "Principles of Business and Innovation Valuation",
+          "description": "Requirements:  Must meet RCB upper division course requirements and 45 semester hours.Mastering the appraisal of a business is both art and science. FI 4350 provides a comprehensive introduction to business valuation theory, principles, and practices. Through readings and case analyses, this course provides the qualitative and quantitative knowledge integral to assessing corporate performance and prospects. In this course, students will learn how to identify appropriate data, appraise companies through financial/competitive analysis, select the appropriate valuation approach (income, market, asset-based), make adjustments, derive value conclusions, write a formal valuation report for a valuation project, and present that report to a panel of industry professionals.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|FI 4350E",
+          "course_code": "FI 4350E",
+          "title": "Principles of Business and Innovation Valuation",
+          "description": "Requirements:  Must meet RCB upper division course requirements and 45 semester hours.Mastering the appraisal of a business is both art and science. FI 4350 provides a comprehensive introduction to business valuation theory, principles, and practices. Through readings and case analyses, this course provides the qualitative and quantitative knowledge integral to assessing corporate performance and prospects. In this course, students will learn how to identify appropriate data, appraise companies through financial/competitive analysis, select the appropriate valuation approach (income, market, asset-based), make adjustments, derive value conclusions, write a formal valuation report for a valuation project, and present that report to a panel of industry professionals.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|FI 4360E",
+          "course_code": "FI 4360E",
+          "title": "Advanced Topics in Business Valuation",
+          "description": "In FI 4360E, students will acquire the skills needed to critically assess and value traditional businesses, as well as early-stage companies, intellectual property, and disruptive technologies. They will learn to apply key principles, methodologies, and frameworks to evaluate the strategic value, growth potential, and risk factors associated with firms in different industries. By the end of the course, students will be equipped to create and present compelling valuation reports and investment pitches that effectively communicate their findings to diverse stakeholders. This course prepares students for careers in investment banking, venture capital, private equity, and entrepreneurial ventures",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|FI 4300",
+          "course_code": "FI 4300",
+          "title": "Advanced Corporate Finance",
+          "description": "Requirements:  Must meet RCB upper division course requirements and 45 semester hours.  This course develops a framework for analyzing corporate investment and financial decisions facing financial managers and introduces students to the tools to make such decisions. Students are introduced to the central issues in capital structure and dividend policy decisions and the interaction between financing and investment decisions.  Techniques are introduced for evaluating strategic investments in technology, mergers and acquisitions, corporate restruc- turings and research and development. They also form the basis for the valuation of firms in traditional and new-technology industries and security offerings such as initial public offerings. A variety of pedagogical vehicles are used including problem solving, case studies, lectures, and group projects.",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q006",
+      "query": "How do healthcare teams evaluate patient safety risks and improve clinical workflows?",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|HI 4120",
+          "course_code": "HI 4120",
+          "title": "Workflow and Process Management in Health IT",
+          "description": "Business Processes in Health Informatics. Prerequisite- Entrance into BIS degree in Health Informatics or permission of instructor. This course examines the fundamentals of health workflow process analysis and redesign as a necessary component of practice automation in health information technology (HIT). Topics include workflow and technology design, process validation, quality improvement, change management, strategic planning, and the future of Healthcare IT.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|CNHP 4107",
+          "course_code": "CNHP 4107",
+          "title": "Usability and Human Factors in Clinical Informatics",
+          "description": "This course will explore the discussion of rapid prototyping, user-centered design understanding effects of new technology workflow on downstream processes; facilitation of unit-wide focus groups or simulation.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|RT 3025",
+          "course_code": "RT 3025",
+          "title": "Patient Evaluation",
+          "description": "A study of procedures for laboratory and clinical evaluation of the respiratory and critical care patient. Three lecture hours and two lab hours per week.   Three lecture hours and two lab hours per week.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|DHYG 4706",
+          "course_code": "DHYG 4706",
+          "title": "Integration of Risk Assessment and Preventive Intervention",
+          "description": "This online course evaluates the advancements in chair-side diagnostics to identify factors that affect oral and overall health. 3 credit hours.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|PHPH 4350",
+          "course_code": "PHPH 4350",
+          "title": "Introduction to Workplace Safety and Health",
+          "description": "This course introduces the student to the broad variety of health and safety issues that exist in occupational settings.  An overview of the nature of various types of workplaces, including, mining, manufacturing, office, and health care settings are examined.   The goal of the course is to provide students with information on the types of health and safety issues that exist in various workplaces. The student will be expected to be able to differentiate between workplace hazards arising from physical factors, such as heat, cold, exertion and ionizing and non-ionizing radiation, and chemical exposures.   Students are also introduced to the concepts of the use of personal protective equipment and engineering controls for the protection of workers, as well as understanding the role of regulatory agencies.",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q007",
+      "query": "I want to learn techniques for interviewing sources and writing investigative news stories.",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|JOUR 4600",
+          "course_code": "JOUR 4600",
+          "title": "Readings in Journalism",
+          "description": "Readings and discussion of selected books and periodicals; reports, critiques, and lectures.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|CMIS 4500",
+          "course_code": "CMIS 4500",
+          "title": "Techniques for Multimedia Narrative Investigation",
+          "description": "Students learn strategies and techniques for journalistic, archival, and historical research to support narrative non-fiction content on any media platform: print, digital, podcasts, audio, and documentary television and film. Project work focuses on a specific issue area (e.g., civil rights/incarceration), aiming to produce a final media project reflecting best historical/journalistic research methods.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|ENGL 3190A",
+          "course_code": "ENGL 3190A",
+          "title": "Introduction to Narrative Podcasting",
+          "description": "This course focuses on the narrative storytelling principles of investigative audio nonfiction. Students will conduct exploratory research, create investigative narrative, and record, edit, and disseminate podcasts. This class provides students access to the technical resources necessary to create podcasts, and facilitates interactions with successful podcasters and writers.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|JOUR 4002",
+          "course_code": "JOUR 4002",
+          "title": "Public Affairs Reporting",
+          "description": "Researching, interviewing, reporting and developing multi-sourced stories that impact the public, such as the environment, health, education, safety, freedom of information, and more. Includes significant outside engagement to produce in-depth stories.City Scholars course. May include a Signature Experience component.  City Scholars course. May include a Signature Experience component.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|JOUR 1010",
+          "course_code": "JOUR 1010",
+          "title": "Introduction to Media Writing",
+          "description": "Explores the principles and foundations of journalistic writing, from concise and accurate story construction to reporting techniques. Assignments are designed to help students master baseline journalism and PR skills in writing and editing, including grammar, punctuation, interviewing techniques, and more.",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q008",
+      "query": "How can organizations secure computer networks against cyberattacks and data breaches?",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|CIS 4688",
+          "course_code": "CIS 4688",
+          "title": "Protecting Business Systems and Networks",
+          "description": "Requirements:  Must meet RCB upper division course requirements and 45. This course focuses on three specific aspects of data communication, storage and processing systems: 1) the technological underpinnings of data transmission over computer networks; 2) the known approaches to compromise and/or damage the networks; and 3) skills and methods necessary to prevent, detect and recover from network-based attacks. This course presents both theory and practice of network attack and defense, and discusses contemporary tools, techniques and methodologies of attackers and defenders alike.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|CIS 4684",
+          "course_code": "CIS 4684",
+          "title": "Cybersecurity Tools and Solutions",
+          "description": "This course focuses on identifying and utilizing security tools that are used to protect an organizations network. Specifically, this course will focus on 1) network boundary protection; 2) end point protection; 3) secure communications; 4) vulnerability identification and mitigation; and 5) security incident and event monitoring. This course presents both theory and practice of information security defense, and discusses open source/proprietary tools, AI-based agents, techniques and methodologies of attackers and defenders alike.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|CSC 4222",
+          "course_code": "CSC 4222",
+          "title": "Fundamentals of Cybersecurity",
+          "description": "This course provides an initial overview on the topic of Information Security. It covers the basics of encryption and decryption, program security including viruses and other malicious code, application security, security in operating systems, security in networks and distributed systems, different methods of administering security, and legal and ethical issues in computer security.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|FTA 4100",
+          "course_code": "FTA 4100",
+          "title": "Intro to Information Security for FinTech",
+          "description": "Co-requisites: CIS 4680.The purpose of this course is to introduce the business student to the rapidly evolving and critical international arenas of privacy, information security, and critical infrastructure. This course is designed to develop knowledge and skills for security of information and information systems within organizations. It focuses on concepts and methods associated with security across several systems platforms, including internal and Internet-facing systems. The course utilizes a world view to examine critical infrastructure concepts as well as techniques for assessing risk associated with accidental and intentional breaches of security in a global network. It introduces the associated issues of ethical uses of information and of privacy considerations.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|CSC 4224",
+          "course_code": "CSC 4224",
+          "title": "Ethical Hacking",
+          "description": "Introduction to the methods and techniques used by computer hackers for malicious activity and by penetration testers for defensive measures. Understanding of the techniques used by intruders will lead to the design of countermeasures for secure computer systems. Students will implement hands-on experiments to learn identification of vulnerabilities in servers, websites, wireless networks, and cryptologic systems.",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q009",
+      "query": "Looking for a course on protecting enterprise systems and identifying digital security vulnerabilities.",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|ITEC 4235",
+          "course_code": "ITEC 4235",
+          "title": "Computer Security",
+          "description": "This course provides a broad overview of computer security concepts, emphasizing foundational principles of security technology, trusted computing, multilevel security, and the management aspects of information and computer security. Students will gain a wider perspective on protecting digital systems and managing security in diverse computing environments.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|CIS 4684",
+          "course_code": "CIS 4684",
+          "title": "Cybersecurity Tools and Solutions",
+          "description": "This course focuses on identifying and utilizing security tools that are used to protect an organizations network. Specifically, this course will focus on 1) network boundary protection; 2) end point protection; 3) secure communications; 4) vulnerability identification and mitigation; and 5) security incident and event monitoring. This course presents both theory and practice of information security defense, and discusses open source/proprietary tools, AI-based agents, techniques and methodologies of attackers and defenders alike.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|CIS 4680",
+          "course_code": "CIS 4680",
+          "title": "Intro to Security",
+          "description": "Requirements:  Must meet RCB upper division course requirements and 45 semester hours.This course is designed to develop knowledge and skills for security of information and information systems within organizations. It focuses on concepts and methods associated with security across several systems platforms, including internal and Internet facing networks. The course overviews critical infrastructure concepts as well as techniques for assessing risk associated with accidental and intentional breaches of security. It introduces the associated issues of ethical uses of information and privacy considerations.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|CIS 4690",
+          "course_code": "CIS 4690",
+          "title": "Information and Information Systems Security Risk Management",
+          "description": "Crosslisting: NEX 4104. Requirements:  Must meet RCB upper division course requirements and 45 semester hours. Crosslisting: NEX 4104.This course develops knowledge and skills in risk based information security management geared toward preventive management and assurance of security of information and information systems in technology-enabled environments. It focuses on risk assessments, risk mitigation strategies, risk profiling and sensitivity, quantitative and qualitative models of calculating risk exposures, security controls and services, threat and vulnerability management, financing the cost of security risks, and return on investment for information security initiatives. The course presents several risk assessment models with an ultimate goal of identifying and realizing the unique and acceptable level of information risk for an organization.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|CSC 4227",
+          "course_code": "CSC 4227",
+          "title": "Network Security",
+          "description": "This course provides students with a detailed understanding of the fundamentals of network security and related topics. Topics to be covered include: Security standards-SSL/TLS and SET, PGP and S/MIME for electronic mail security, Firewalls, IDS, Secret Key and Public/Private Key Cryptography Cryptographic Hashes and Message Digests, Authentication Systems (Kerberos), Digital signatures and digital certificates.",
+          "evidence_excerpt": null
+        }
+      ]
+    },
+    {
+      "query_id": "Q010",
+      "query": "I want to study how public policies are designed and evaluated to address urban social problems.",
+      "mode": "recorded_demo",
+      "results": [
+        {
+          "rank": 1,
+          "course_id": "GSU|2026-2027|PMAP 4041",
+          "course_code": "PMAP 4041",
+          "title": "Policy Data Analysis",
+          "description": "This course focuses on quantitative research methods applicable to the study of public policy. Students will be introduced to the use of descriptive statistics, techniques of data visualization (such as tables, charts, graphs and maps), as well as to the development and testing of empirical hypotheses using basic inferential statistical methods. A grade of C- or higher in ECON 2105 or ECON 2106 is recommended.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 2,
+          "course_id": "GSU|2026-2027|PMAP 3011",
+          "course_code": "PMAP 3011",
+          "title": "Policy and Politics in the American City",
+          "description": "This course is designed to introduce students to the study of policy and political issues in American cities.  It draws upon a variety of the social sciences to answer questions such as how cities have changed over time, what kinds of people live in cities, why people and things are located where they are in cities, how people in cities earn a living, and how cities are governed.  Often, Atlanta will serve as a case study for illustrating many of the issues that will be considered.Cities Perspectives Course.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 3,
+          "course_id": "GSU|2026-2027|SOCI 4226",
+          "course_code": "SOCI 4226",
+          "title": "Urban Sociology",
+          "description": "Analysis of urban society on the basis of the population, social organization, and social relationships of each.Cities Scholars course.  Cities Scholars course.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 4,
+          "course_id": "GSU|2026-2027|PMAP 4051",
+          "course_code": "PMAP 4051",
+          "title": "Evaluating Public Policy",
+          "description": "This course will survey research methods applicable to the evaluation of public policy. Course topics will cover fundamental techniques and practice of program evaluation for effectiveness in program administration. The course contrasts deductive and inductive approaches as well as the advantages of using evaluation as a mechanism for program improvement.",
+          "evidence_excerpt": null
+        },
+        {
+          "rank": 5,
+          "course_id": "GSU|2026-2027|PMAP 4401",
+          "course_code": "PMAP 4401",
+          "title": "Urban Demography and Analysis",
+          "description": "A course using computer spreadsheets and assigned readings to analyze planning and economic development issues.  Case problems may include population, employment, land use, environmental, and transportation examples. PMAP 3411 is recommended.Cities Perspectives Course.",
+          "evidence_excerpt": null
+        }
+      ]
+    }
+  ]
+}
