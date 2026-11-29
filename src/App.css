@@ -87,11 +87,18 @@
 
 .search-form button,
 .sample-chip,
-.card-toggle {
+.card-toggle,
+.retry-button {
   border: 0;
   background: transparent;
   font: inherit;
   cursor: pointer;
+}
+
+.search-form button:disabled,
+.sample-chip:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
 }
 
 .search-form button {
@@ -149,19 +156,54 @@
   font-size: 40px;
 }
 
-.demo-notice {
+.mode-badge {
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.mode-badge--live {
+  background: #d5f2dd;
+  color: #163025;
+}
+
+.mode-badge--demo {
   background: #ece7fb;
   color: #44396a;
-  border-radius: 999px;
-  padding: 7px 14px;
-  font-size: 16px;
-  font-weight: 700;
 }
 
 .state-message {
   margin: 16px 0 0;
   font-size: 21px;
   color: #544d5a;
+}
+
+.error-box {
+  margin-top: 16px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: #fdecec;
+  border: 1px solid #f2c2c2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.error-message {
+  margin: 0;
+  font-size: 19px;
+  color: #7a1c1c;
+}
+
+.retry-button {
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: #7a1c1c;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
 }
 
 .results-grid {
